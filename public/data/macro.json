@@ -1,14 +1,14 @@
 {
- "genere_le": "2026-12-22",
- "derniere_publication": "2026-12-22",
+ "genere_le": "2026-12-23",
+ "derniere_publication": "2026-12-23",
  "indicateurs": {
   "taux_bce": {
    "libelle": "Taux de dépôt de la BCE",
    "unite": "%",
    "frequence": "à chaque décision",
-   "derniere_valeur": 2.5,
-   "date_valeur": "2026-09-16",
-   "date_publication": "2026-12-22",
+   "derniere_valeur": 2.75,
+   "date_valeur": "2026-12-23",
+   "date_publication": "2026-12-23",
    "source_nom": "Banque centrale européenne",
    "source_url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
    "source_api": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&detail=dataonly",
@@ -16,8 +16,8 @@
    "note_historique": "Dates d'entrée en vigueur de chaque changement de taux, depuis 1999.",
    "derives": {
     "variation_pb": 25,
-    "valeur_precedente": 2.25,
-    "date_precedente": "2026-06-17",
+    "valeur_precedente": 2.5,
+    "date_precedente": "2026-09-16",
     "methode": "Écart en points de base avec le taux précédent."
    },
    "historique": [
@@ -276,9 +276,13 @@
     {
      "date": "2026-09-16",
      "valeur": 2.5
+    },
+    {
+     "date": "2026-12-23",
+     "valeur": 2.75
     }
    ],
-   "date_consultation": "2026-12-22"
+   "date_consultation": "2026-12-23"
   },
   "permis_construire": {
    "libelle": "Permis de construire, logements autorisés",
